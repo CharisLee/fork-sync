@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:55:12Z",
+  "updated_at": "2026-12-25T07:14:29Z",
   "excluded": {
     "CharisLee/aboutme-pets": {
       "code": "409",
@@ -215,842 +215,853 @@
       "code": "422",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/android-release.yaml` without `workflow` scope",
       "since": "2026-12-24T06:55:12Z"
+    },
+    "CharisLee/Moltskin-Browser": {
+      "code": "422",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "since": "2026-12-25T07:14:29Z"
     }
   },
   "last": {
-    "CharisLee/Mika": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/mika-test-apk.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/proxypin": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/skills-vercel": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/stylekit": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/iTerm2-Color-Schemes": {
+    "CharisLee/MyDouyin": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/CyberVerse": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Moltskin-Browser": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Sharkode": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/anything2explainer": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/mg-styles-15": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/video-talkcraft": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/skill": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/MatrixMedia": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Myntra": {
-      "status": "failed",
-      "code": "422",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/android-release.yaml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/stringers": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/PriceAI": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/wxkit": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/convbased-app": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/skills-games": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/AiToEarn": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/dawnui": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/NikonLink": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/skills": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/taste-skill": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/skills-android": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Skypro": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/pull-request.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/RuiC-MusicDock": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/build-desktop.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/mkdocs-material": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Lucent": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/awesome-cheatsheets": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/vercel": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Filee": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/build.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Gullix": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/publish-release.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/jailbreaks": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Wonder-Lantern-Z-fc": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/llm.asm": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Tools3000": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/sculta": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/npm-publish.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/nihaixia": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/helm-x": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/folia-major": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "There are merge conflicts",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/zword": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/LinkSwift": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/cyber-xiaoya-live": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/video-shotcraft": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/pr-checks.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/hypit": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/WinCompositorGuard": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/rustyfiles": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/moderate.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Arke": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/pebrel": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/android-release.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/flow-mcp": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/test.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/atrium-desktop": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/build.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/g1-multiline-research": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/g1-acq-plus": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/rea": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/wechat-ai-autoresponder": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/dub": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/MaaFramework": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/test.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/ai-goofish-monitor": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/windows-portable.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/pushan": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/rust-anything": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/suiji": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/build-all-platforms.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/fast-anything": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/workbuddy-manager": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/oink": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/Claude-Cage": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/gpt6-Astra": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/android-build.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/lucian-uxui-prompt": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/ECC": {
-      "status": "skipped_auto",
-      "code": "",
-      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/apk-reverse-skill": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/style-atlas": {
-      "status": "skipped_self",
-      "code": "",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
-    },
-    "CharisLee/google-ultra": {
-      "status": "synced",
-      "code": "200",
-      "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/html-video": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/skills": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/stylekit": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/iTerm2-Color-Schemes": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/dawnui": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/convbased-app": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/MatrixMedia": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/skill": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/video-talkcraft": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/mg-styles-15": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/anything2explainer": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Sharkode": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Moltskin-Browser": {
+      "status": "failed",
+      "code": "422",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/CyberVerse": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Mika": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/mika-test-apk.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/proxypin": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/skills-vercel": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Myntra": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/android-release.yaml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/stringers": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/PriceAI": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/wxkit": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/skills-games": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/AiToEarn": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/NikonLink": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/taste-skill": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/skills-android": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Skypro": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/pull-request.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/RuiC-MusicDock": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/build-desktop.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/mkdocs-material": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Lucent": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/awesome-cheatsheets": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/vercel": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Filee": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/build.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Gullix": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/publish-release.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/jailbreaks": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Wonder-Lantern-Z-fc": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/llm.asm": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Tools3000": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/sculta": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/npm-publish.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/nihaixia": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/helm-x": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/folia-major": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "There are merge conflicts",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/zword": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/LinkSwift": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/cyber-xiaoya-live": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/video-shotcraft": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/pr-checks.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/hypit": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/WinCompositorGuard": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/rustyfiles": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/moderate.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Arke": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/pebrel": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/android-release.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/flow-mcp": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/test.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/atrium-desktop": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/build.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/g1-multiline-research": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/g1-acq-plus": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/rea": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/wechat-ai-autoresponder": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/dub": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/MaaFramework": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/test.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/ai-goofish-monitor": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/windows-portable.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/pushan": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/rust-anything": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/suiji": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/build-all-platforms.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/fast-anything": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/workbuddy-manager": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/oink": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/Claude-Cage": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/gpt6-Astra": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/android-build.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/lucian-uxui-prompt": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/ECC": {
+      "status": "skipped_auto",
+      "code": "",
+      "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/apk-reverse-skill": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/style-atlas": {
+      "status": "skipped_self",
+      "code": "",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
+    },
+    "CharisLee/google-ultra": {
+      "status": "synced",
+      "code": "200",
+      "error": "",
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/reverse-skill": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/uptime-kuma": {
       "status": "skipped_auto",
       "code": "",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/auto-test.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/HGhubX": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/ghidra": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/gods-eye-view": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/Concat": {
       "status": "skipped_auto",
       "code": "",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/build-app.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/3x-ui": {
       "status": "skipped_auto",
       "code": "",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/release.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/legba": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/CS-Notes": {
       "status": "skipped_auto",
       "code": "",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/website.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/mkdocs": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/shiori": {
       "status": "skipped_auto",
       "code": "",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/_golangci-lint.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/Scrapling": {
       "status": "skipped_auto",
       "code": "",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/stale.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/proxy_admin_free": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/awesome-toolbox-chinese": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/self-hosted-livesync-server": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/run": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/CRMEB": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/ChinaTextbook": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/code-video-showcase": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/awesome-short-drama-skills": {
       "status": "skipped_auto",
       "code": "",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/aimy-skill": {
       "status": "skipped_auto",
       "code": "",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/ci.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/xtool": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/iFixAi": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/aboutme-pets": {
       "status": "skipped_auto",
       "code": "",
       "error": "There are merge conflicts",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/muse2api": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/mobilegym": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/diagram-design": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/dsh-voice-ai-girlfriend": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/BrowserSkill": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/mobile-app-ui-design": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/google-qr-sms-helper": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/impeccable": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/Mole": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/nuclei": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/VoiceStudio": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/laya": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/strix": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/artex-ymh": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/hanshuang-codex": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/XSXB-Band": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/G0DM0D3": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/openspeedy": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/CLI-Anything": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/pentagi": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/scaffold-master": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/hanshuang-codex-new": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/dsh-purge": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/hanshuang-inject-tool": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/mono-color-skill": {
       "status": "skipped_self",
       "code": "",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/ARTEX": {
       "status": "skipped_auto",
       "code": "",
       "error": "There are merge conflicts",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/T3MP3ST": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/simplify-codebase": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/transparent-finance-agent": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/FMHY": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/ppanel-docs": {
       "status": "skipped_auto",
       "code": "",
       "error": "There are merge conflicts",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/x-ui": {
       "status": "skipped_auto",
       "code": "",
       "error": "refusing to allow a Personal Access Token to create or update workflow `.github/workflows/release.yml` without `workflow` scope",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/next-terminal": {
       "status": "skipped_auto",
       "code": "",
       "error": "There are merge conflicts",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/NF": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/iroiro": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/super-productivity-themes": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/HackBrowserData": {
       "status": "skipped_auto",
       "code": "",
       "error": "There are merge conflicts",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/goproxy": {
       "status": "skipped_auto",
       "code": "",
       "error": "There are merge conflicts",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/bbrplus": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/v2ray-1": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/python-scripting": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     },
     "CharisLee/FingerTransparentView": {
       "status": "synced",
       "code": "200",
       "error": "",
-      "at": "2026-12-24T06:55:12Z"
+      "at": "2026-12-25T07:14:29Z"
     }
   }
 }
