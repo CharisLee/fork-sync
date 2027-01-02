@@ -26,7 +26,7 @@ jobs:
           # 例: EXCLUDE_REPOS: "CharisLee/old-project,CharisLee/frozen-fork"
           EXCLUDE_REPOS: ""
           # true = 自动跳过已自带 merge-upstream / sync 类 Action 的 fork，避免重复合并
-          SKIP_SELF_MANAGED: "true"
+          SKIP_SELF_MANAGED: "false"
         run: |
           failed=0
           now="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
